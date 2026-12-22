@@ -11,7 +11,7 @@ I build tools that let people do more with AI, regardless of their technical bac
 | Project | What it lets you do |
 | --- | --- |
 | **[AppChef](https://appchef.dev)** | Describe a game, reminder, or everyday helper and get a working mini app. No code or API-key setup. |
-| **[Freedomstack](https://app.freedomstack.dev)** | Build business records, forms, reports, and invoices in plain words, and let your team work with them from WhatsApp. |
+| **[Freedomstack](https://app.freedomstack.dev)** | Your ERP copilot. Create and update business records, pull reports, and handle invoices in plain English—right from WhatsApp. |
 | **[Floorplan CAD](https://github.com/jainsanil18/floorplan-cad)** · Open source | Use Claude to turn a layout into rule-checked floor plans, CAD drawings, and 3D models. [Watch a demo](https://x.com/sanil_022/status/2133206565113282713). |
 | **[Keys](https://github.com/sanil-23/keys)** · Open source | Keep API keys in macOS Keychain and control which projects and AI coding agents can use them. [Watch a demo](https://x.com/sanil_022/status/2135073312439149036). |
 

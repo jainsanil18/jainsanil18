@@ -24,6 +24,8 @@ Most of that contribution history lives on **[@sanil-23](https://github.com/sani
 Projects I contribute to:
 
 - **[OpenHuman](https://github.com/tinyhumansai/openhuman):** Rust runtime, tool execution, and memory systems for AI agents.
+- **[ToolRouter](https://github.com/tinyhumansai/toolrouter):** route tasks to relevant tools while reducing tool-schema context for the main model.
+- **[TinyHivemind](https://github.com/tinyhumansai/tinyhivemind):** coordination mechanics for agents to propose, challenge, and converge on shared decisions.
 - **[OpenCompany](https://github.com/tinyhumansai/opencompany):** orchestration and runtime behavior for agents working toward a shared goal.
 - **[Agent evaluations](https://github.com/tinyhumansai/openhuman-benchmarks):** evaluation infrastructure, agent-run diagnostics, and harness improvements guided by failures.
 

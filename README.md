@@ -15,9 +15,9 @@ I build tools that let people do more with AI, regardless of their technical bac
 | **[Floorplan CAD](https://github.com/jainsanil18/floorplan-cad)** · Open source | Use Claude to turn a layout into rule-checked floor plans, CAD drawings, and 3D models. [Watch a demo](https://x.com/sanil_022/status/2133206565113282713). |
 | **[Keys](https://github.com/sanil-23/keys)** · Open source | Keep API keys in macOS Keychain and control which projects and AI coding agents can use them. [Watch a demo](https://x.com/sanil_022/status/2135073312439149036). |
 
-### AI harness engineering at Tiny Humans AI
+### AI harness engineering & model fine-tuning at Tiny Humans AI
 
-My main work is building and optimizing AI agent harnesses at **[Tiny Humans AI](https://github.com/tinyhumansai)**: reliable execution, memory, tool use, and evaluations that help diagnose failures and improve the system.
+At **[Tiny Humans AI](https://github.com/tinyhumansai)**, I build and optimize AI agent harnesses and fine-tune models. My work covers reliable execution, memory, tool use, and evaluations that help diagnose failures and improve the system.
 
 Most of that contribution history lives on **[@sanil-23](https://github.com/sanil-23)**. Both accounts are me.
 

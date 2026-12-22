@@ -21,11 +21,11 @@ At **[Tiny Humans AI](https://github.com/tinyhumansai)**, I build and optimize A
 
 Most of that contribution history lives on **[@sanil-23](https://github.com/sanil-23)**. Both accounts are me.
 
-A few examples:
+Projects I contribute to:
 
-- **[Benchmark diagnostics](https://github.com/tinyhumansai/openhuman-benchmarks/pull/23):** trajectory inspection and fixes to the environment, timeouts, and logging in the Terminal-Bench rig.
-- **[End-to-end memory evaluation](https://github.com/tinyhumansai/openhuman-benchmarks/pull/39):** evaluate memory through the real OpenHuman agent, using long histories and no-memory comparisons.
-- **[Runtime limits](https://github.com/tinyhumansai/opencompany/pull/2554):** recognize wall-clock stops and keep pause notices from being treated as completed deliverables.
+- **[OpenHuman](https://github.com/tinyhumansai/openhuman):** Rust runtime, tool execution, and memory systems for AI agents.
+- **[OpenCompany](https://github.com/tinyhumansai/opencompany):** orchestration and runtime behavior for agents working toward a shared goal.
+- **[Agent evaluations](https://github.com/tinyhumansai/openhuman-benchmarks):** evaluation infrastructure, agent-run diagnostics, and harness improvements guided by failures.
 
 ### Previously
 

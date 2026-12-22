@@ -33,4 +33,4 @@ Projects I contribute to:
 
 Agent orchestration and SDKs at **[DPSN](https://github.com/DPSN-org/deepsense)**, and real-time voice at **[Talker Network](https://github.com/talker-network)**.
 
-[Website](https://jainsanil18.github.io/) · [X](https://x.com/sanil_022) · [LinkedIn](https://www.linkedin.com/in/sanil-jain-169234116/) · [Email](mailto:jainsanil18@gmail.com)
+[Website](https://jainsanil18.github.io/) · [X](https://x.com/sanil_022) · [LinkedIn](https://www.linkedin.com/in/sanil-jain-169234116/) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=jainsanil18%40gmail.com)
